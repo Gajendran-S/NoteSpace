@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Login from "./Login";
 import Register from "./Register";
 
-const API = "https://notespace-rlwl.onrender.com/api";
+const API = "/api";
 
 function App() {
   const [page, setPage] = useState("login");
@@ -439,4 +439,5 @@ function App() {
 }
 
 export default App;
+
 

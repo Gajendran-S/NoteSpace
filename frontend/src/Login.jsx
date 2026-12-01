@@ -12,7 +12,7 @@ function Login({ onLogin, onSwitchToRegister }) {
 
     try {
       const response = await fetch(
-        "https://notespace-rlwl.onrender.com/api/auth/login",
+        "/api/auth/login",
         {
           method: "POST",
           credentials: "include",
@@ -122,4 +122,5 @@ function Login({ onLogin, onSwitchToRegister }) {
 }
 
 export default Login;
+
 
