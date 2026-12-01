@@ -13,9 +13,10 @@ function Register({ onSwitchToLogin }) {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/api/auth/register",
+        "https://notespace-rlwl.onrender.com/api/auth/register",
         {
           method: "POST",
+          credentials: "include",
           headers: {
             "Content-Type": "application/json"
           },
@@ -141,3 +142,5 @@ function Register({ onSwitchToLogin }) {
 }
 
 export default Register;
+
+
